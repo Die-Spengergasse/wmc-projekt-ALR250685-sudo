@@ -17,9 +17,6 @@ body {
     transition: 0.3s;
 }
 
-/* ========================= */
-/* HEADER */
-/* ========================= */
 
 header {
 
@@ -50,10 +47,6 @@ header p {
     margin-bottom: 20px;
 }
 
-/* ========================= */
-/* DARK MODE BUTTON */
-/* ========================= */
-
 #darkModeBtn {
 
     background-color: white;
@@ -82,9 +75,6 @@ header p {
     background-color: #dbeafe;
 }
 
-/* ========================= */
-/* MAIN */
-/* ========================= */
 
 main {
 
@@ -95,9 +85,6 @@ main {
     padding: 30px;
 }
 
-/* ========================= */
-/* CARDS */
-/* ========================= */
 
 .reservation-section,
 .list-section {
@@ -122,9 +109,6 @@ h2 {
     font-size: 28px;
 }
 
-/* ========================= */
-/* FORM */
-/* ========================= */
 
 form {
 
@@ -162,9 +146,6 @@ input:focus {
     box-shadow: 0 0 10px rgba(37, 99, 235, 0.2);
 }
 
-/* ========================= */
-/* CHECKBOXEN */
-/* ========================= */
 
 label input[type="checkbox"] {
 
@@ -173,9 +154,6 @@ label input[type="checkbox"] {
     transform: scale(1.2);
 }
 
-/* ========================= */
-/* BUTTONS */
-/* ========================= */
 
 button {
 
@@ -207,9 +185,6 @@ button:hover {
     box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
 }
 
-/* ========================= */
-/* RESERVATION LIST */
-/* ========================= */
 
 #reservationList {
 
@@ -238,9 +213,6 @@ button:hover {
     transform: scale(1.01);
 }
 
-/* ========================= */
-/* DELETE BUTTON */
-/* ========================= */
 
 #reservationList button {
 
@@ -251,9 +223,6 @@ button:hover {
             #dc2626);
 }
 
-/* ========================= */
-/* DARK MODE */
-/* ========================= */
 
 .dark {
 
