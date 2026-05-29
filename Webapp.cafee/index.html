@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservierungssystem</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <h1>🍽️ Tischreservierung</h1>
+
+        <p>
+            Reserviere deinen Tisch schnell und einfach
+        </p>
+
+        <button id="darkModeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+    <main>
+
+        <section class="reservation-section">
+
+            <h2>Neue Reservierung</h2>
+
+            <form id="reservationForm">
+
+                <!-- NAME -->
+
+                <label for="name">
+                    Name
+                </label>
+
+                <input type="text" id="name" required>
+
+                <!-- PERSONEN -->
+
+                <label for="persons">
+                    Personenanzahl
+                </label>
+
+                <input type="number" id="persons" min="1" max="10" required>
+
+                <!-- DATUM -->
+
+                <label for="date">
+                    Datum
+                </label>
+
+                <input type="date" id="date" required>
+
+                <!-- UHRZEIT -->
+
+                <label for="time">
+                    Uhrzeit
+                </label>
+
+                <input type="time" id="time" required>
+
+                <!-- CHECKBOXEN -->
+
+                <h3>Extras</h3>
+
+                <label>
+                    <input type="checkbox" id="window">
+                    Fensterplatz
+                </label>
+
+                <label>
+                    <input type="checkbox" id="birthday">
+                    Geburtstag
+                </label>
+
+                <label>
+                    <input type="checkbox" id="vegan">
+                    Veganes Essen
+                </label>
+
+                <label>
+                    <input type="checkbox" id="childSeat">
+                    Kinderstuhl
+                </label>
+
+                <!-- BUTTON -->
+
+                <button type="submit">
+                    Reservieren
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- LISTE -->
+
+        <section class="list-section">
+
+            <h2>Reservierungen</h2>
+
+            <ul id="reservationList"></ul>
+
+        </section>
+
+    </main>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

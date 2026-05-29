@@ -1,0 +1,299 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+
+    background: linear-gradient(135deg,
+            #dbeafe,
+            #eff6ff);
+
+    color: #1e293b;
+
+    transition: 0.3s;
+}
+
+/* ========================= */
+/* HEADER */
+/* ========================= */
+
+header {
+
+    background: linear-gradient(135deg,
+            #475b85,
+            #1d4ed8);
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px 20px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+
+    font-size: 42px;
+
+    margin-bottom: 10px;
+}
+
+header p {
+
+    font-size: 18px;
+
+    margin-bottom: 20px;
+}
+
+/* ========================= */
+/* DARK MODE BUTTON */
+/* ========================= */
+
+#darkModeBtn {
+
+    background-color: white;
+
+    color: #2563eb;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#darkModeBtn:hover {
+
+    transform: scale(1.05);
+
+    background-color: #dbeafe;
+}
+
+/* ========================= */
+/* MAIN */
+/* ========================= */
+
+main {
+
+    max-width: 950px;
+
+    margin: auto;
+
+    padding: 30px;
+}
+
+/* ========================= */
+/* CARDS */
+/* ========================= */
+
+.reservation-section,
+.list-section {
+
+    background-color: white;
+
+    padding: 30px;
+
+    margin-bottom: 25px;
+
+    border-radius: 24px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+
+    color: #637499;
+
+    margin-bottom: 25px;
+
+    font-size: 28px;
+}
+
+/* ========================= */
+/* FORM */
+/* ========================= */
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+label {
+
+    font-weight: bold;
+}
+
+input {
+
+    padding: 14px;
+
+    border-radius: 12px;
+
+    border: 2px solid #cbd5e1;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+input:focus {
+
+    outline: none;
+
+    border-color: #cdd7a9;
+
+    box-shadow: 0 0 10px rgba(37, 99, 235, 0.2);
+}
+
+/* ========================= */
+/* CHECKBOXEN */
+/* ========================= */
+
+label input[type="checkbox"] {
+
+    margin-right: 10px;
+
+    transform: scale(1.2);
+}
+
+/* ========================= */
+/* BUTTONS */
+/* ========================= */
+
+button {
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg,
+            hsl(221, 69%, 75%),
+            #839ada);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* ========================= */
+/* RESERVATION LIST */
+/* ========================= */
+
+#reservationList {
+
+    list-style: none;
+}
+
+#reservationList li {
+
+    background-color: #f8fafc;
+
+    margin-top: 15px;
+
+    padding: 20px;
+
+    border-radius: 16px;
+
+    border-left: 6px solid #b2b9c8;
+
+    line-height: 1.8;
+
+    transition: 0.3s;
+}
+
+#reservationList li:hover {
+
+    transform: scale(1.01);
+}
+
+/* ========================= */
+/* DELETE BUTTON */
+/* ========================= */
+
+#reservationList button {
+
+    margin-top: 15px;
+
+    background: linear-gradient(135deg,
+            #ef4444,
+            #dc2626);
+}
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+.dark {
+
+    background: linear-gradient(135deg,
+            #0f172a,
+            #1e293b);
+
+    color: white;
+}
+
+.dark .reservation-section,
+.dark .list-section {
+
+    background-color: #1e293b;
+}
+
+.dark input {
+
+    background-color: #98b3da;
+
+    color: white;
+
+    border: 2px solid #475569;
+}
+
+.dark #reservationList li {
+
+    background-color: #334155;
+
+    border-left: 6px solid #9aafc8;
+}
+
+.dark h2 {
+
+    color: #a0b2c9;
+}
+
+.dark #darkModeBtn {
+
+    background-color: #334155;
+
+    color: white;
+}
