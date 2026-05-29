@@ -1,9 +1,5 @@
 console.log("Reservierungssystem gestartet");
 
-// =======================================
-// 1) STATE
-// =======================================
-
 const STORAGE_KEY = "reservation-app";
 
 const state = {
@@ -11,9 +7,6 @@ const state = {
     darkMode: false
 };
 
-// =======================================
-// 2) STORAGE
-// =======================================
 
 function saveState() {
 
@@ -41,9 +34,6 @@ function loadState() {
     }
 }
 
-// =======================================
-// 3) DOM ELEMENTS
-// =======================================
 
 const body = document.body;
 
@@ -56,9 +46,6 @@ const reservationList =
 const darkModeBtn =
     document.getElementById("darkModeBtn");
 
-// =======================================
-// 4) RENDER FUNCTIONS
-// =======================================
 
 function renderReservations() {
 
@@ -107,9 +94,7 @@ function renderReservations() {
             ${reservation.childSeat ? "Ja" : "Nein"}
         `;
 
-        // ==========================
-        // DELETE BUTTON
-        // ==========================
+    
 
         const deleteBtn =
             document.createElement("button");
@@ -134,9 +119,7 @@ function renderReservations() {
     });
 }
 
-// =======================================
-// DARK MODE
-// =======================================
+
 
 function renderDarkMode() {
 
@@ -156,9 +139,6 @@ function renderDarkMode() {
     }
 }
 
-// =======================================
-// 5) EVENT HANDLERS
-// =======================================
 
 function handleReservation(event) {
 
@@ -166,9 +146,7 @@ function handleReservation(event) {
 
     const reservation = {
 
-        // ==========================
-        // INPUTS
-        // ==========================
+    
 
         name:
             document.getElementById("name").value,
@@ -182,9 +160,6 @@ function handleReservation(event) {
         time:
             document.getElementById("time").value,
 
-        // ==========================
-        // CHECKBOXEN
-        // ==========================
 
         windowSeat:
             document.getElementById("window").checked,
@@ -199,40 +174,22 @@ function handleReservation(event) {
             document.getElementById("childSeat").checked
     };
 
-    // ==========================
-    // STATE UPDATE
-    // ==========================
 
     state.reservations.push(reservation);
 
-    // ==========================
-    // RENDER
-    // ==========================
 
     renderReservations();
 
-    // ==========================
-    // SAVE
-    // ==========================
 
     saveState();
 
-    // ==========================
-    // RESET
-    // ==========================
 
     form.reset();
 
-    // ==========================
-    // SUCCESS MESSAGE
-    // ==========================
 
     alert("✅ Reservierung gespeichert!");
 }
 
-// =======================================
-// DARK MODE TOGGLE
-// =======================================
 
 function toggleDarkMode() {
 
@@ -244,9 +201,7 @@ function toggleDarkMode() {
     saveState();
 }
 
-// =======================================
-// 6) EVENT LISTENERS
-// =======================================
+
 
 form.addEventListener(
     "submit",
@@ -258,9 +213,6 @@ darkModeBtn.addEventListener(
     toggleDarkMode
 );
 
-// =======================================
-// 7) INITIALIZATION
-// =======================================
 
 function init() {
 
@@ -273,8 +225,7 @@ function init() {
 
 init();
 
-// =======================================
-// 8) DEBUGGING
-// =======================================
+
+
 
 console.log(state);
